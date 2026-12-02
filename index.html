@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="googlebot" content="noindex, nofollow">
+  <meta name="description" content="Cinematic listing tour preview.">
+  <meta name="theme-color" content="#071426">
+  <title>190 Oscar Godwin — Cinematic Tour Preview</title>
+  <style>
+    :root {
+      --bg: #071426;
+      --bg-2: #0c1d36;
+      --card: #0e2240;
+      --text: #f4f1ea;
+      --muted: #b9c3d3;
+      --gold: #c9a44c;
+      --gold-2: #e0c06a;
+      --line: rgba(201, 164, 76, 0.35);
+    }
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: radial-gradient(1200px 700px at 50% -10%, #12305a 0%, var(--bg) 55%);
+      color: var(--text);
+      font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      min-height: 100%;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 32px 20px 48px;
+    }
+    header {
+      text-align: center;
+      max-width: 920px;
+      margin-bottom: 24px;
+    }
+    .kicker {
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      font-size: 0.72rem;
+      color: var(--gold-2);
+      margin: 0 0 10px;
+      font-weight: 600;
+    }
+    h1 {
+      font-family: "Palatino Linotype", Palatino, "Iowan Old Style", Georgia, serif;
+      font-weight: 600;
+      font-size: clamp(1.6rem, 3.4vw, 2.35rem);
+      line-height: 1.2;
+      margin: 0 0 8px;
+    }
+    .sub {
+      margin: 0;
+      color: var(--muted);
+      font-size: 1.02rem;
+    }
+    .player-wrap {
+      width: min(1120px, 100%);
+      background: #000;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+    video {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #000;
+      vertical-align: middle;
+    }
+    .actions {
+      width: min(1120px, 100%);
+      display: flex;
+      justify-content: center;
+      margin-top: 22px;
+    }
+    .download {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(180deg, var(--gold-2), var(--gold));
+      color: #1a1408;
+      text-decoration: none;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+      padding: 12px 20px;
+      border-radius: 999px;
+      box-shadow: 0 8px 24px rgba(201, 164, 76, 0.28);
+    }
+    .download:hover { filter: brightness(1.06); }
+    footer {
+      margin-top: 28px;
+      color: #8b97a8;
+      font-size: 0.85rem;
+      text-align: center;
+    }
+    @media (max-width: 640px) {
+      body { padding: 20px 14px 36px; }
+      .player-wrap { border-radius: 10px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="kicker">Video Preview</p>
+    <h1>190 Oscar Godwin — Cinematic Tour Preview</h1>
+    <p class="sub">Preview for feedback · AI enhanced</p>
+  </header>
+  <div class="player-wrap">
+    <video
+      controls
+      playsinline
+      preload="metadata"
+      poster="poster.jpg"
+      src="190-oscar-godwin.mp4?v=1">
+      Sorry, your browser can’t play this video. You can
+      <a href="190-oscar-godwin.mp4?v=1" download="190-Oscar-Godwin-Tour.mp4">download the HD file</a>
+      instead.
+    </video>
+  </div>
+  <div class="actions">
+    <a class="download" href="190-oscar-godwin.mp4?v=1" download="190-Oscar-Godwin-Tour.mp4">Download HD</a>
+  </div>
+  <footer>AI enhanced video · Agent Edge</footer>
+</body>
+</html>
